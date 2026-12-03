@@ -29,6 +29,7 @@
  "searchable": 2,"playerType":2,"ext":"./sub/360.js"
 },
 {"key":"qqjs","name":"腾云驾雾(js)","type":3,"api":"./js/QQTV.js"},
+{"key":"小鹿快看","name": "小鹿影視(js)","type": 3,"api":"./js/小鹿.js"},
 {"key": "dr南瓜APP","name": "南瓜APP(js)","type": 3, "api": "https://gitee.com/lyun_1_0/tb/raw/master/模块/min.js",
     "ext": {
     "appId": "10003",
@@ -76,6 +77,7 @@
 {"key": "DongP","name": "懂片秒播(py)", "type": 3,"api": "./py/懂片.py", "searchable":1},
 {"key": "drAPP","name": "河豚APP(py)","type":3,"api": "https://cnb.cool/hogo_box/box/-/git/raw/main/py/河豚.py"},  
 { "key":"MiNOapp","name":"米诺APP(py)","type":3,"api":"./py/MiNO.py","searchable":1},
+{ "key":"秒看app","name":"秒看APP(py)","type":3,"api":"./py/秒看4K.py","searchable":1},
 {"key":"枫叶","name": "枫叶影视(py)","type": 3,"api": "./cat/枫叶.py","searchable": 1,"quickSearch": 1,
  "filterable": 1,"changeable": 1,"playable": 1
 },
