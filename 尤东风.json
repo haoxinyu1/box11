@@ -3,7 +3,7 @@
 "wallpaper":"https://wp.upx8.com/api.php",//
 "warningText": "尤东风友情提示:个人自用接口💠他人请谨慎用之",//
 "sites":[
-{"key":"瓜子js","name":"尤东风自用接口💠他人请谨慎用之","type":3,"api":"./cat/瓜子.py","changeable":1,"filterable":1},
+{"key":"瓜子py","name":"尤东风自用接口💠他人请谨慎用之","type":3,"api":"./cat/瓜子APP.py","changeable":1,"filterable":1},
 {"key": "荐片app","name": "荐片影視(js)","type": 3,"api": "./sub/荐片.js","类型": "影視"},
 {"key": "咖啡","name": "咖啡4k(T4)","type": 4,"api": "http://8.134.205.252:39466/pz/co4k.php/api.php/provide/vod/?ac=list"},
 /*{"key":"未来影視","name":"未来4K影視","type":1,"api":"http://110.42.66.100:12678/api.php","searchable":1,"quickSearch":1,
@@ -122,6 +122,7 @@
              }
 },
 {"key": "AiBot","name": "爱看影视()","type": 3,"api": "csp_Ikanbot","searchable": 1,"quickSearch":1,"changeable":0},
+/*
 {"name": "嗷呜①线影视","key": "AppV7Fz", "type": 3, "api": "csp_AppV7Amns","searchable": 1, "quickSearch": 1,"changeable": 1,
  "jar": "https://file.icve.com.cn/file_doc/305/994/4C4F8A2CE645A5539405DEFE99D17FA3.png",
  "ext": "AppV7Fz"
@@ -137,7 +138,7 @@
 { "name": "嗷呜⑥线影视","key": "AppV7Mtq","type": 3,"api": "csp_AppV7Amns","searchable": 1, "quickSearch": 1,"changeable": 1,
 	 "jar": "https://file.icve.com.cn/file_doc/305/994/4C4F8A2CE645A5539405DEFE99D17FA3.png",
   "ext": "AppV7Mtq"
-},
+},*/
 {"key":"五大平台","name":"五大平台()","type":3,"api":"csp_AppYsV2","searchable":1,"ext": "http://39.105.18.5:5565/api.php/app/"},
 {"key":"紫金影视","name":"紫金影视()","type":3,"api":"csp_AppYsV2","searchable":1,"ext":"http://www.zjcvod.com/api.php/app/"},
 {"key":"红中影视","name": "红中影视(js)","type":3,"api":"./lib/drpy2.min.js",
