@@ -19,14 +19,6 @@
  "ext":"./lib/采集之王.js?type=url&params=./sub/采集静态.json$1$1"
 },
 {"key": "xigua","name":"西瓜视频(js)","type":3,"api": "./js/西瓜.js"},
-{ "key": "js_hulu", "name": "葫芦app(js)","type": 3, "api": "./lib/AppGet.js",
-   "ext": {
-                "host": "http://v12-1-hulucms.nmgzxrl.com",
-                "key": "8R33VQSxzmCaHpEX",
-                "类型": "APP",
-                "api": 2
-          }
-},
 {"key":"SP360","name":"360影视(js)","type":3,"api":"./lib/drpy2.min.js",
  "searchable": 2,"playerType":2,"ext":"./sub/360.js"
 },
@@ -81,9 +73,10 @@
 { "key":"MiNOapp","name":"米诺APP(py)","type":3,"api":"./py/MiNO.py","searchable":1},
 { "key":"秒看app","name":"秒看APP(py)","type":3,"api":"./py/秒看4K.py","searchable":1},
 {"key": "咖啡","name": "咖啡4k(py)","type": 3,"api": "./py/咖咖.py"},
-{"key":"枫叶","name": "枫叶影视(py)","type": 3,"api": "./cat/枫叶.py","searchable": 1,"quickSearch": 1,
+{"key":"枫叶","name": "凡客影视(py)","type": 3,"api": "./py/凡客.py","searchable": 1,"quickSearch": 1,
  "filterable": 1,"changeable": 1,"playable": 1
 },
+{"key":"五大平台","name":"pomo平台(py)","type":3,"api":"./py/pomo.py","searchable":1},
 {"key":"飞猫影视","name": "飞猫影视(py)","type": 3,"api": "./py/Ncat.py","searchable": 1,"quickSearch": 1},
 {"key": "咕噜APP", "name": "咕噜APP()","type": 3, "api": "csp_Gulu","searchable": 1,"filterable": 1},
 {"key": "瓜子影视","name": "瓜子影视()","type": 3,"api": "csp_Gz360","searchable": 1,"filterable":1,
@@ -102,6 +95,7 @@
       }
 },
 {"key": "DongP","name": "懂片秒播()", "type": 3,"api": "csp_DongPian", "searchable":1},
+{"key": "看么","name": "看么APP()","type": 3,"api": "csp_KanJuMe","searchable": 1,"quickSearch": 1},
 {"key":"柠檬影视","name":"柠檬影视()","type":3,"api":"csp_Nmvod","playerType":2,
  "jar":"https://ncstatic.clewm.net/rsrc/2025/0915/15/e210975c2c794cbc8bb1839b54ac213e.png",
  "ext":"7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
@@ -156,7 +150,6 @@
 	 "jar": "https://file.icve.com.cn/file_doc/305/994/4C4F8A2CE645A5539405DEFE99D17FA3.png",
   "ext": "AppV7Mtq"
 },*/
-{"key":"五大平台","name":"五大平台()","type":3,"api":"csp_AppYsV2","searchable":1,"ext": "http://39.105.18.5:5565/api.php/app/"},
 {"key":"紫金影视","name":"紫金影视()","type":3,"api":"csp_AppYsV2","searchable":1,"ext":"http://www.zjcvod.com/api.php/app/"},
 {"key":"红中影视","name": "红中影视(js)","type":3,"api":"./lib/drpy2.min.js",
  "searchable": 1,"quickSearch": 1,"ext": "./sub/红中影视.js"
